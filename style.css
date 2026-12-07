@@ -114,3 +114,7 @@ footer a { color: var(--muted); margin: 0 10px; }
   .hero { padding-top: 48px; }
   .hero p.lede { font-size: 18px; }
 }
+
+/* Real app icon, clipped to the iOS rounded square */
+.brand img, .hero .icon { border-radius: 22.5%; display: block; }
+.hero .icon { overflow: hidden; }
